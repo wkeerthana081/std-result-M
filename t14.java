@@ -51,7 +51,7 @@ public class t14 {
 
     private static final String DB_URL = "jdbc:mysql://localhost:3306/customer_db";
     private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = "your_password";
+    private static final String DB_PASSWORD = "keerthu@8889";
 
     public static void main(String[] args) {
         TreeMap<Integer, Customer> customerMap = new TreeMap<>();
